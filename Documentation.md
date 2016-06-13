@@ -3,6 +3,8 @@
 ### ASP.NET MVC 
 An open-source web application framework developed by Microsoft, which implements the model-view-controller (MVC) architecture.
 
+More [here.](www.asp.net/mvc)
+
 ##### ASP.NET Razor
 An ASP.NET programming syntax used to create dynamic web pages. The Razor syntax is a template markup syntax, based on the C# programming language, that enables the programmer to use an HTML construction workflow.
 
@@ -15,8 +17,11 @@ A high-level, dynamic, untyped and interpreted programming language. Alongside H
 ##### jQuery
 A free open-source JavaScript library designed to simplify client-side scripting of HTML.
 
+More [here.](https://jquery.com/)
 ##### GoJS
 A feature-rich JavaScript library for implementing custom interactive diagrams and complex visualizations across modern web browsers and platforms.
+
+More [here.](http://gojs.net/)
 
 # How it works
 
