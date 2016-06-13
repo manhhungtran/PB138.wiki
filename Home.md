@@ -20,4 +20,4 @@ For more details, please visit the [documentation](https://github.com/manhhungtr
 * Manh Hung Tran, učo 433556 (@manhhungtran)
 
 ### Final report
-For final report visit this link.
+For final report visit this [link](https://github.com/manhhungtran/PB138/blob/master/zaverecna_zprava_docbook.xml).
